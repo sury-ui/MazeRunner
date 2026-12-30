@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MazeRunner</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header>
+            <div class="tag">JAVA PATHFINDING SYSTEM</div>
+
+            <h1>MAZE<span>RUNNER</span></h1>
+
+            <p>Every problem has a path. Probably.</p>
+            <p class="instructions">
+    Left-click to place Start • Right-click to place Destination
+</p>
+        </header>
+
+        <div class="toolbar">
+            <button id="generateBtn">Generate Maze</button>
+            <button id="solveBtn" disabled>Find Shortest Path</button>
+            <button id="resetBtn">Reset</button>
+        </div>
+
+<div class="animation-controls">
+
+    <label for="speedSlider">
+        Animation Speed
+    </label>
+
+    <input
+        type="range"
+        id="speedSlider"
+        min="1"
+        max="10"
+        value="6"
+    >
+
+    <span id="speedValue">6×</span>
+
+    <label class="toggle">
+        <input type="checkbox" id="showExploration" checked>
+        Show exploration
+    </label>
+
+</div>
+
+
+        <div class="maze-panel">
+            <canvas id="mazeCanvas"></canvas>
+        </div>
+
+        <div class="legend">
+            <div><span class="indicator wall"></span> Wall</div>
+            <div><span class="indicator passage"></span> Passage</div>
+            <div><span class="indicator start"></span> Start</div>
+            <div><span class="indicator end"></span> Destination</div>
+            <div>
+    <span class="indicator explored"></span> Explored
+</div>
+            <div><span class="indicator path"></span> Shortest Path</div>
+        </div>
+
+        <div class="stats">
+
+            <div class="stat">
+                <p>MAZE SIZE</p>
+                <h2 id="mazeSize">--</h2>
+            </div>
+
+            <div class="stat">
+                <p>CELLS EXPLORED</p>
+                <h2 id="exploredCount">0</h2>
+            </div>
+
+            <div class="stat">
+                <p>PATH LENGTH</p>
+                <h2 id="pathLength">--</h2>
+            </div>
+
+            <div class="stat">
+                <p>ALGORITHM</p>
+                <h2>BFS</h2>
+            </div>
+
+        </div>
+
+        <div class="status" id="status">
+            Initializing system...
+        </div>
+
+        <footer>
+            Powered by Java.
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
